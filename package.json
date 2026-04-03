@@ -71,7 +71,7 @@
     "puppeteer": "^24.37.5",
     "sass": "1.97.3",
     "tsconfig-paths": "4.2.0",
-    "typescript": "5.9.3",
+    "typescript": "6.0.2",
     "typescript-eslint": "^8.56.1",
     "unlighthouse": "0.17.6",
     "vite": "^6.4.1",
